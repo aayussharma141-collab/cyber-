@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishShield AI | Advanced Phishing Protection</title>
+    <meta name="description" content="Protect yourself from advanced phishing attacks with PhishShield AI. Real-time detection, simulations, and actionable security insights.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mesh-bg"></div>
+    <header>
+        <nav class="container">
+            <div class="logo">PhishShield <span>AI</span></div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#detector">Detector</a></li>
+                <li><a href="#simulator">Simulator</a></li>
+                <li><a href="#dashboard">Insights</a></li>
+            </ul>
+            <a href="#detector" class="btn btn-primary nav-cta">Try Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">AI-Powered Defense</span>
+                    <h1>Outsmart Phishing with <span>Intelligence</span></h1>
+                    <p>PhishShield AI uses advanced machine learning to detect and block sophisticated phishing attempts before they reach your inbox.</p>
+                    <div class="hero-actions">
+                        <a href="#detector" class="btn btn-primary">Start Analyzing</a>
+                        <a href="#simulator" class="btn btn-secondary">Guided Simulation</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="shield-orb-container">
+                        <div class="shield-orb"></div>
+                        <div class="shield-ring"></div>
+                        <div class="shield-ring"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="container section">
+            <h2 class="text-center">Revolutionary Protection</h2>
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="icon-box">🔍</div>
+                    <h3>Deep Detection</h3>
+                    <p>Analyze links and attachments with our multi-layered AI detection engine.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box">🛡️</div>
+                    <h3>Real-time Shield</h3>
+                    <p>Active monitoring that blocks malicious traffic in milliseconds.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box">🎓</div>
+                    <h3>Safe Learning</h3>
+                    <p>Interactive simulations to train your team against modern social engineering.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box">📊</div>
+                    <h3>Risk Insights</h3>
+                    <p>Detailed dashboards visualizing your organization's security posture.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Detector Section -->
+        <section id="detector" class="container section">
+            <div class="detector-container glass">
+                <div class="detector-header">
+                    <h2>AI Phishing Detector</h2>
+                    <p>Enter a URL or paste email content to analyze for phishing threats.</p>
+                </div>
+                <div class="detector-box">
+                    <textarea id="analysis-input" placeholder="Paste URL or email content here..."></textarea>
+                    <button id="analyze-btn" class="btn btn-primary">Analyze Now</button>
+                </div>
+                <div id="analysis-results" class="analysis-results hidden">
+                    <div class="analysis-steps">
+                        <div class="step" data-step="1">Identifying sources...</div>
+                        <div class="step" data-step="2">Scanning metadata...</div>
+                        <div class="step" data-step="3">AI pattern matching...</div>
+                    </div>
+                    <div id="final-result" class="final-result"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulator Section -->
+        <section id="simulator" class="container section">
+            <div class="simulator-wrapper">
+                <div class="simulator-content">
+                    <h2>Phishing Simulator</h2>
+                    <p>Can you spot the threat? Test your awareness with our real-world scenarios.</p>
+                    <div id="sim-container" class="sim-container glass">
+                        <!-- Simulation content injected here -->
+                        <div class="sim-start-screen">
+                            <h3>Scenario: The "Urgent" Account Verification</h3>
+                            <p>You received an email about an "unauthorized login attempt". Is it real or fake?</p>
+                            <button id="start-sim-btn" class="btn btn-primary">Start Simulation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="container section">
+            <h2 class="text-center">Global Threat Intelligence</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card glass">
+                    <h3>Active Protections</h3>
+                    <div class="stat-value" id="stat-protections">1,240,582</div>
+                    <div class="stat-label">Total scans completed</div>
+                </div>
+                <div class="dashboard-card glass">
+                    <h3>Threats Blocked</h3>
+                    <div class="stat-value" id="stat-blocked">42,891</div>
+                    <div class="stat-label">Attacks stopped today</div>
+                </div>
+                <div class="dashboard-card glass full-width">
+                    <h3>Live Threat Map (Simulated)</h3>
+                    <div class="map-placeholder">
+                        <div class="pulse-point" style="top: 30%; left: 20%;"></div>
+                        <div class="pulse-point" style="top: 50%; left: 70%;"></div>
+                        <div class="pulse-point" style="top: 80%; left: 40%;"></div>
+                        <div class="pulse-point" style="top: 20%; left: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">PhishShield <span>AI</span></div>
+            <p>&copy; 2026 PhishShield AI Security. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Security Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
